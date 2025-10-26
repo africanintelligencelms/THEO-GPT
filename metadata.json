@@ -1,0 +1,5 @@
+{
+  "name": "AI Bible Exposition Platform",
+  "description": "A multi-module platform for Bible exposition. Features a user-facing conversational AI for study, and a manager portal for theological centers to customize doctrine. Includes user/admin authentication and onboarding.",
+  "requestFramePermissions": []
+}
